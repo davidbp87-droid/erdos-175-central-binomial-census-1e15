@@ -1,0 +1,10 @@
+rows OK: 18971 rows, counts/largest/exact-f/block-minima(2..39) verified
+f=6 dyadic witnesses blocks 40..49 OK; block minima 6 there
+ratio minimum OK: 6/ln(633868654739520) = 0.176041549713; f>=7 bound 7/ln(10^15)=0.202671
+direct comb factorisation 5<=n<=300 agrees with digit-sum v_p
+negative control rejected: one f value altered
+negative control rejected: duplicate row
+negative control rejected: largest f=5 row dropped
+negative control rejected: spurious row n=10^15 f=5
+negative control rejected: unsorted rows
+ALL CHECKS PASS

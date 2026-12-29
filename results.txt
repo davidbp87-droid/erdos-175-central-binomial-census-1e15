@@ -1,0 +1,14 @@
+Erdos 175 f(n) census, 5 <= n <= 10^15 (exact, exhaustive)
+f(n) = largest e such that p^e | C(2n,n) for some prime p
+candidates (popcount<=6): 18257521
+f=1 count=0 largest=-
+f=2 count=31 largest=1056
+f=3 count=212 largest=540928
+f=4 count=1996 largest=1090519552
+f=5 count=16732 largest=831076204544
+f=6 count=175302 largest=633868654739520
+total f<=6: 194273; complete f<=5 list: f_le_5_1e15.txt (18971 rows)
+min f(n)/ln n = 6/ln(633868654739520) = 0.176041549713
+dyadic block minima: k=2..10 -> 2; 11..19 -> 3; 20..30 -> 4; 31..39 -> 5; 40..49 -> 6
+decades: 10^9 counts 0/31/212/1995/16254/139389 minratio 4/ln(537927682)=0.198972954446
+         10^12 counts 0/31/212/1996/16732/173406 minratio 5/ln(831076204544)=0.182175993158

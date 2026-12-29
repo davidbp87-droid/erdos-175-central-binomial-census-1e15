@@ -1,0 +1,57 @@
+DONE N=1000000000000000 cand=18257521
+f=1 count=0 largest=0
+f=2 count=31 largest=1056
+f=3 count=212 largest=540928
+f=4 count=1996 largest=1090519552
+f=5 count=16732 largest=831076204544
+f=6 count=175302 largest=633868654739520
+minratio f=6 n=633868654739520 ratio=0.176041549713
+block 2^2 minf=2 witness=5
+block 2^3 minf=2 witness=8
+block 2^4 minf=2 witness=16
+block 2^5 minf=2 witness=32
+block 2^6 minf=2 witness=65
+block 2^7 minf=2 witness=136
+block 2^8 minf=2 witness=256
+block 2^9 minf=2 witness=520
+block 2^10 minf=2 witness=1056
+block 2^11 minf=3 witness=2052
+block 2^12 minf=3 witness=4132
+block 2^13 minf=3 witness=8200
+block 2^14 minf=3 witness=24576
+block 2^15 minf=3 witness=32832
+block 2^16 minf=3 witness=65664
+block 2^17 minf=3 witness=147456
+block 2^18 minf=3 witness=262528
+block 2^19 minf=3 witness=540676
+block 2^20 minf=4 witness=1069056
+block 2^21 minf=4 witness=2359296
+block 2^22 minf=4 witness=4325440
+block 2^23 minf=4 witness=8523776
+block 2^24 minf=4 witness=19922944
+block 2^25 minf=4 witness=50332672
+block 2^26 minf=4 witness=69271552
+block 2^27 minf=4 witness=138412560
+block 2^28 minf=4 witness=272662528
+block 2^29 minf=4 witness=536875020
+block 2^30 minf=4 witness=1090519552
+block 2^31 minf=5 witness=2215116801
+block 2^32 minf=5 witness=4297064452
+block 2^33 minf=5 witness=8625602560
+block 2^34 minf=5 witness=17196908800
+block 2^35 minf=5 witness=34369175556
+block 2^36 minf=5 witness=68723675265
+block 2^37 minf=5 witness=139654725632
+block 2^38 minf=5 witness=283606257664
+block 2^39 minf=5 witness=831076204544
+block 2^40 minf=6 witness=1099513725440
+block 2^41 minf=6 witness=2199560651776
+block 2^42 minf=6 witness=4398047563906
+block 2^43 minf=6 witness=8796101677056
+block 2^44 minf=6 witness=23089760960520
+block 2^45 minf=6 witness=35596974178304
+block 2^46 minf=6 witness=70368752762896
+block 2^47 minf=6 witness=145205328085056
+block 2^48 minf=6 witness=281681270407170
+block 2^49 minf=6 witness=564599220879456
+fle5 rows=18971
